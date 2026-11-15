@@ -14,6 +14,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }} # no nível do job para o `if` do passo do Sonar enxergar
     defaults:
       run:
         working-directory: backend
@@ -36,8 +38,6 @@ jobs:
 
       - name: SonarCloud (Quality Gate bloqueante)
         if: ${{ env.SONAR_TOKEN != '' }}
-        env:
-          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         run: ./gradlew sonar -Dsonar.qualitygate.wait=true
 
       - uses: actions/upload-artifact@v4
