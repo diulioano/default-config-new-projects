@@ -1,4 +1,4 @@
-# ai-agent-rules
+# default-config-new-projects
 
 Regras globais compartilhadas entre **Claude Code** e **Codex** para projetos com a stack
 **Java 25 + Spring Boot 4 + React/Vite/TS**, com Spec Kit, commits por tarefa, PR por User Story,
@@ -9,7 +9,7 @@ As regras só se ativam em projetos dessa stack; em pasta vazia o agente pergunt
 ## Instalação (na sua máquina)
 
 ```bash
-git clone git@github.com:<seu-usuario>/ai-agent-rules.git ~/.ai-agent-rules
+git clone git@github.com:diulioano/default-config-new-projects.git ~/.ai-agent-rules
 ~/.ai-agent-rules/install.sh
 ```
 
